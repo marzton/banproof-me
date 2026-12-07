@@ -1,0 +1,3 @@
+{
+  "install": "pnpm install --frozen-lockfile --config.dangerouslyAllowAllBuilds=true || pnpm install --no-lockfile --config.dangerouslyAllowAllBuilds=true"
+}
